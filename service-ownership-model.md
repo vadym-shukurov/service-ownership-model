@@ -85,8 +85,8 @@ Standard dashboards must be active for the following metrics:
 ### 🧪 Quality Gates & The Test Pyramid
 
 ```
-                        ┌───────────┐
-                       ╱    E2E     ╲          ~10%
+                        ┌─────────┐
+                       ╱    E2E    ╲          ~10%
                       ╱─────────────╲         Few, Critical
                      ╱               ╲
                     ╱  Integration    ╲        ~20%
@@ -124,14 +124,14 @@ When a production incident occurs, the owning squad follows this structured resp
 │                    INCIDENT RESPONSE LIFECYCLE                      │
 ├─────────────────────────────────────────────────────────────────────┤
 │                                                                     │
-│   ┌──────────┐      ┌──────────────┐      ┌─────────────┐          │
-│   │ RESPONSE │ ───► │  POSTMORTEM  │ ───► │ PREVENTION  │          │
-│   └──────────┘      └──────────────┘      └─────────────┘          │
+│   ┌──────────┐      ┌──────────────┐      ┌─────────────┐           │
+│   │ RESPONSE │ ───► │  POSTMORTEM  │ ───► │ PREVENTION  │           │
+│   └──────────┘      └──────────────┘      └─────────────┘           │
 │        │                   │                    │                   │
 │        ▼                   ▼                    ▼                   │
-│   Squad leads         Blameless            Prioritize              │
-│   restoration         root cause           prevention              │
-│   of service          analysis             tasks                   │
+│   Squad leads         Blameless            Prioritize               │
+│   restoration         root cause           prevention               │
+│   of service          analysis             tasks                    │
 │                                                                     │
 └─────────────────────────────────────────────────────────────────────┘
 ```
