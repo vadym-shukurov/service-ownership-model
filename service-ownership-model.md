@@ -22,18 +22,18 @@
 To enable **high-velocity Continuous Delivery**, we shift from a centralized "Gatekeeper" model to a **Decentralized Ownership** model. Squads are empowered as **autonomous mini-startups** that own the full lifecycle of their services.
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│                    OWNERSHIP TRANSFORMATION                         │
-├─────────────────────────────────────────────────────────────────────┤
-│                                                                     │
-│   Traditional Model          →        Ownership Model               │
-│   ─────────────────                   ─────────────────             │
-│   Centralized Control                 Distributed Authority         │
-│   Gatekeepers                         Enablers                      │
-│   Siloed Responsibilities             End-to-End Ownership          │
-│   Slow Release Cycles                 Continuous Delivery           │
-│                                                                     │
-└─────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────┐
+│                    OWNERSHIP TRANSFORMATION                        │
+├────────────────────────────────────────────────────────────────────┤
+│                                                                    │
+│   Traditional Model          →        Ownership Model              │
+│   ─────────────────                   ─────────────────            │
+│   Centralized Control                 Distributed Authority        │
+│   Gatekeepers                         Enablers                     │
+│   Siloed Responsibilities             End-to-End Ownership         │
+│   Slow Release Cycles                 Continuous Delivery          │
+│                                                                    │
+└────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -50,19 +50,19 @@ The **"Paved Road"** model defines clear boundaries: Platform teams build the in
 | **Operate** | Provides Observability Stack (Logs/Metrics) | Owns On-call, MTTR, and Incident Response |
 
 ```
-    Platform Team                            Product Squad
-    ─────────────                            ─────────────
-         │                                       │
-         │    ┌────────────────────────────┐     │
-         ├───►│     THE PAVED ROAD         │◄────┤
-         │    │                            │     │
-         │    │  • Standardized Tooling    │     │
-         │    │  • Best Practice Templates │     │
-         │    │  • Observability Stack     │     │
-         │    │  • CI/CD Infrastructure    │     │
-         │    └────────────────────────────┘     │
-         │                                       │
-    ENABLES                                   DRIVES
+    Platform Team                           Product Squad
+    ─────────────                           ─────────────
+         │                                      │
+         │    ┌────────────────────────────┐    │
+         ├───►│     THE PAVED ROAD         │◄───┤
+         │    │                            │    │
+         │    │  • Standardized Tooling    │    │
+         │    │  • Best Practice Templates │    │
+         │    │  • Observability Stack     │    │
+         │    │  • CI/CD Infrastructure    │    │
+         │    └────────────────────────────┘    │
+         │                                      │
+    ENABLES                                  DRIVES
 ```
 
 ---
@@ -89,10 +89,10 @@ Standard dashboards must be active for the following metrics:
                        ╱    E2E    ╲          ~10%
                       ╱─────────────╲         Few, Critical
                      ╱               ╲
-                    ╱  Integration    ╲        ~20%
+                    ╱  Integration    ╲       ~20%
                    ╱───────────────────╲      API Coverage
                   ╱                     ╲
-                 ╱     Unit Tests        ╲     ~70%
+                 ╱     Unit Tests        ╲    ~70%
                 ╱─────────────────────────╲   Fast, Isolated
                └───────────────────────────┘
 ```
@@ -120,20 +120,20 @@ Standard dashboards must be active for the following metrics:
 When a production incident occurs, the owning squad follows this structured response:
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│                    INCIDENT RESPONSE LIFECYCLE                      │
-├─────────────────────────────────────────────────────────────────────┤
-│                                                                     │
-│   ┌──────────┐      ┌──────────────┐      ┌─────────────┐           │
-│   │ RESPONSE │ ───► │  POSTMORTEM  │ ───► │ PREVENTION  │           │
-│   └──────────┘      └──────────────┘      └─────────────┘           │
-│        │                   │                    │                   │
-│        ▼                   ▼                    ▼                   │
-│   Squad leads         Blameless            Prioritize               │
-│   restoration         root cause           prevention               │
-│   of service          analysis             tasks                    │
-│                                                                     │
-└─────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────┐
+│                    INCIDENT RESPONSE LIFECYCLE                   │
+├──────────────────────────────────────────────────────────────────┤
+│                                                                  │
+│   ┌──────────┐      ┌──────────────┐      ┌─────────────┐        │
+│   │ RESPONSE │ ───► │  POSTMORTEM  │ ───► │ PREVENTION  │        │
+│   └──────────┘      └──────────────┘      └─────────────┘        │
+│        │                   │                    │                │
+│        ▼                   ▼                    ▼                │
+│   Squad leads         Blameless            Prioritize            │
+│   restoration         root cause           prevention            │
+│   of service          analysis             tasks                 │
+│                                                                  │
+└──────────────────────────────────────────────────────────────────┘
 ```
 
 | Phase | Action | Owner |
@@ -176,8 +176,7 @@ Every incident, every release, every sprint is a chance to get better.
 ### The Ownership Mindset
 
 ```
-   "Don't ask what your platform can do for you,
-    ask what you can do for your service."
+   "Don't ask what your platform can do for you, ask what you can do for your service."
 ```
 
 ---
