@@ -50,19 +50,19 @@ The **"Paved Road"** model defines clear boundaries: Platform teams build the in
 | **Operate** | Provides Observability Stack (Logs/Metrics) | Owns On-call, MTTR, and Incident Response |
 
 ```
-    Platform Team                              Product Squad
-    ─────────────                              ─────────────
-         │                                          │
-         │    ┌────────────────────────────┐       │
-         ├───►│     THE PAVED ROAD         │◄──────┤
-         │    │                            │       │
-         │    │  • Standardized Tooling    │       │
-         │    │  • Best Practice Templates │       │
-         │    │  • Observability Stack     │       │
-         │    │  • CI/CD Infrastructure    │       │
-         │    └────────────────────────────┘       │
-         │                                          │
-    ENABLES                                    DRIVES
+    Platform Team                            Product Squad
+    ─────────────                            ─────────────
+         │                                       │
+         │    ┌────────────────────────────┐     │
+         ├───►│     THE PAVED ROAD         │◄────┤
+         │    │                            │     │
+         │    │  • Standardized Tooling    │     │
+         │    │  • Best Practice Templates │     │
+         │    │  • Observability Stack     │     │
+         │    │  • CI/CD Infrastructure    │     │
+         │    └────────────────────────────┘     │
+         │                                       │
+    ENABLES                                   DRIVES
 ```
 
 ---
